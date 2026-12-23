@@ -1,0 +1,21 @@
+# Deployment-pinned stack (matches requirements (2).txt / Dockerfile python:3.12)
+langchain==0.3.6
+langchain-core==0.3.63
+langchain-community==0.3.5
+langchain-text-splitters==0.3.2
+langchain-groq==0.2.1
+groq==0.37.1
+chromadb==1.5.9
+sentence-transformers==3.3.1
+torch==2.5.1
+streamlit==1.41.1
+pypdf==6.19.0
+beautifulsoup4==4.14.3
+pydub==0.25.1
+audio-recorder-streamlit==0.0.10
+unstructured==0.16.8
+python-pptx==1.0.2
+
+# Evaluation-only
+deepeval==4.3.7
+python-dotenv==1.2.4

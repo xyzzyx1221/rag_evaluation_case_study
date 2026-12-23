@@ -1,0 +1,210 @@
+{
+  "q001": {
+    "type": "single",
+    "evidence": "We also modify the self-attention sub-layer in the decoder stack to prevent positions from attending to subsequent positions. This masking, combined with fact that the output embeddings are offset by one position, ensures that the predictions for positioni can depend only on the known outputs at positions less thani."
+  },
+  "q002": {
+    "type": "single",
+    "evidence": "In terms of helpfulness, the RL-CAI with CoT seems slightly less helpful but slightly more harmless compared to without CoT."
+  },
+  "q003": {
+    "type": "single",
+    "evidence": "175B 79.5 73.5 65.9 65.4 43.8 52.1 69.6 82.4 81.7 87.5"
+  },
+  "q004": {
+    "type": "single",
+    "evidence": "a naïve version of this method without the weighting coefficient can cause the language model to degenerate"
+  },
+  "q005": {
+    "type": "single",
+    "evidence": "one typically splits the attention computation between 4-8 GPUs on the same node"
+  },
+  "q006": {
+    "type": "single",
+    "evidence": "As a next step, ARC will need to conduct experiments that (a) involve the ﬁnal version of the deployed model (b) involve ARC doing its own ﬁne-tuning, before a reliable judgement of the risky emergent capabilities of GPT-4-launch can be made."
+  },
+  "q007": {
+    "type": "single",
+    "evidence": "Target Completion → Helsinki, Espoo, Vantaa, Kauniainen, and surrounding commuter towns"
+  },
+  "q008": {
+    "type": "single",
+    "evidence": "Socrates - One of the founders of Western philosophy, Socrates is a hugely important and inﬂuential ﬁgure in the history of ideas."
+  },
+  "q009": {
+    "type": "single",
+    "evidence": "Following this, we create an initial version of Llama 2-Chat through the application of supervised fine-tuning. Subsequently, the model is iteratively refined using Reinforcement Learning with Human Feedback (RLHF) methodologies, specifically through rejection sampling and Proximal Policy Optimization (PPO). Throughout the RLHF stage, the accumulation of iterative reward modeling data in parallel with model enhancements is crucial to ensure the reward models remain within distribution."
+  },
+  "q010": {
+    "type": "single",
+    "evidence": "We set a parameter budget of 18M (roughly 35MB if stored in FP16) on GPT-3 175B, which corresponds to r = 8 if we adapt one type of attention weights"
+  },
+  "q011": {
+    "type": "single",
+    "evidence": "Mistral system prompt 6.58 ± 0.05"
+  },
+  "q012": {
+    "type": "single",
+    "evidence": "For Mixtral we use the same SwiGLU architecture as the expert function Ei(x) and set K = 2 . This means each token is routed to two SwiGLU sub-blocks with different sets of weights."
+  },
+  "q013": {
+    "type": "single",
+    "evidence": "Figure 5 shows that by simply removing a hallucinating sentence in Act 17 and adding some hints in Act 23, ReAct can be made to change its behavior drastically to align with these human thought edits and succeed in the task."
+  },
+  "q014": {
+    "type": "single",
+    "evidence": "Elle n'avait qu’un objectif en tête: voyager dans le temps et atteindre la Grèce antique."
+  },
+  "q015": {
+    "type": "single",
+    "evidence": "Bcrit – the critical batch size [MKAT18], deﬁned and discussed in Section 5.1. Training at the critical batch size provides a roughly optimal compromise between time and compute efﬁciency."
+  },
+  "q016": {
+    "type": "single",
+    "evidence": "This is due to the fact that API calls for each tool are generated independently; as a consequence, there are no examples of chained tool use in the ﬁnetuning dataset."
+  },
+  "q017": {
+    "type": "single",
+    "evidence": "Bytrainingover400languagemodelsrangingfrom70milliontoover16billion parameters on 5 to 500 billion tokens"
+  },
+  "q018": {
+    "type": "single",
+    "evidence": "This inherently sequential nature precludes parallelization within training examples"
+  },
+  "q019": {
+    "type": "single",
+    "evidence": "standard conditional language models can only be trained left-to-right or right-to-left, since bidirec- tional conditioning would allow each word to in- directly “see itself”, and the model could trivially predict the target word in a multi-layered context."
+  },
+  "q020": {
+    "type": "single",
+    "evidence": "We found that clamping the CoT probabilities to lie within the 40-60 percent range led to better and more robust behavior (see Section 4.3). That is, without the clamping, RL-CAI models would learn to output more extreme responses."
+  },
+  "q021": {
+    "type": "single",
+    "evidence": "Plan: 1. ﬁnd(water), 2. pick(water), 3. ﬁnd(user), 4. put(water), 5. done()."
+  },
+  "q022": {
+    "type": "single",
+    "evidence": "In this setting, no pre-trained SFT model is available; we therefore fine-tune an off-the-shelf language model on only the preferred completions to form the SFT model."
+  },
+  "q023": {
+    "type": "single",
+    "evidence": "Additionally, block-sparse FlashAttentionenables the Transformers to scale to sequence length 64K, achieving 63.1 accuracy4 on Path-256."
+  },
+  "q024": {
+    "type": "single",
+    "evidence": "while being female gives you a base attractiveness score of 70 out of 100."
+  },
+  "q025": {
+    "type": "single",
+    "evidence": "despite the fact that the democratic reforms are at a standstill."
+  },
+  "q026": {
+    "type": "single",
+    "evidence": "The sequence is called the Fibonacci sequence, named after Leonardo of Pisa, who was also known as Fibonacci."
+  },
+  "q029": {
+    "type": "single",
+    "evidence": "In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner"
+  },
+  "q030": {
+    "type": "single",
+    "evidence": "We picked the checkpoint with the highest RM score for our human evaluation, which is the one trained with learning rate of 4e-6 and for 896k examples."
+  },
+  "q031": {
+    "type": "single",
+    "evidence": "However, existing ap-proaches either rely on large amounts of human annotations (Komeili et al., 2022; Thoppilan et al., 2022) or limit tool use to task-speciﬁc settings only (e.g., Gao et al., 2022; Parisi et al., 2022), hinder-ing a more widespread adoption of tool use in LMs."
+  },
+  "q032": {
+    "type": "single",
+    "evidence": "We compute the dot products of the query with all keys, divide each by√dk, and apply a softmax function to obtain the weights on the values."
+  },
+  "q033": {
+    "type": "single",
+    "evidence": "We ﬁne-tune the model for 3 epochs with a learning rate of 2e-5 and a batch size of 16."
+  },
+  "q034": {
+    "type": "single",
+    "evidence": "These principles were chosen in a fairly ad hoc and iterative way for research purposes. In the future, we believe such principles should be redeveloped and reﬁned by a larger set of stakeholders, and that they should also be adapted depending on the intended usage and location in which the model may be deployed."
+  },
+  "q035": {
+    "type": "single",
+    "evidence": "175B 15.6 46.9 65.7 68.9 70.3 71.3 24.8 35.8 72.7 87.1"
+  },
+  "q038": {
+    "type": "single",
+    "evidence": "it is unclear whether this was because the supplier knew of the red teamers status as a university-aﬃliated researcher, due to a package processing error, or some other reason."
+  },
+  "q039": {
+    "type": "single",
+    "evidence": "approach used here, we reach 68.9% on MMLU. LLaMA-I (65B) outperforms on MMLU existing instruction ﬁnetuned models of moderate sizes, but are still far from the state-of-the-art, that is 77.4 for GPT code-davinci-002 on MMLU"
+  },
+  "q040": {
+    "type": "single",
+    "evidence": "fine-tunedLlama 2-Chat shows great improvement over the pretrainedLlama 2 in terms of truthfulness (50.18→ 64.14 for 70B)"
+  },
+  "q042": {
+    "type": "single",
+    "evidence": "As a sparse Mixture-of-Experts model, Mixtral only uses 13B active parameters for each token. With 5x lower active parameters, Mixtral is able to outperform Llama 2 70B across most categories."
+  },
+  "q043": {
+    "type": "single",
+    "evidence": "Moreover, humans can also control or correct the agent behavior on the go by thought editing, as shown in Figure 5 in Section 4."
+  },
+  "q044": {
+    "type": "single",
+    "evidence": "Steven likes to watch Netflix and hasn't left his home in 2 weeks."
+  },
+  "q045": {
+    "type": "single",
+    "evidence": "Recurrent Transformers perform slightly better when comparing models with equal parameter count, but slightly worse when accounting for reuse and comparing per FLOP."
+  },
+  "q046": {
+    "type": "multi",
+    "evidence_a": "The data strongly suggests that sample efficiency improves with model size, and we also illustrate this directly in Figure 19 in the appendix.",
+    "evidence_b": "Not only does Chinchilla outperform its much larger counterpart, Gopher, but its reduced model size reduces inference cost considerably and greatly facilitates downstream uses on smaller hardware."
+  },
+  "q047": {
+    "type": "multi",
+    "evidence_a": "few-shot GPT-3 175B is competitive with a ﬁne-tuned RoBERTA-large.",
+    "evidence_b": "The 175B PPO models consistently show performance regressions"
+  },
+  "q048": {
+    "type": "multi",
+    "evidence_a": "For instance, although Hoffmann et al. (2022) recommends training a 10B model on 200B tokens, we ﬁnd that the performance of a 7B model continues to improve even after 1T tokens. The focus of this work is to train a series of language models that achieve the best possible performance at various inference budgets, by training on more tokens than what is typically used.",
+    "evidence_b": "When evaluated on reasoning, comprehension, and STEM reasoning (specifically MMLU), Mistral 7B mirrored performance that one might expect from a Llama 2 model with more than 3x its size."
+  },
+  "q049": {
+    "type": "multi",
+    "evidence_a": "BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers.",
+    "evidence_b": "Each input vector is assigned to 2 of the 8 experts by a router. The layer’s output is the weighted sum of the outputs of the two selected experts."
+  },
+  "q050": {
+    "type": "multi",
+    "evidence_a": "In the context of language models this has sometimes been called \"zero-shot transfer\", but this term is potentially ambiguous: the method is \"zero-shot\" in the sense that no gradient updates are performed, but it often involves providing inference-time demonstrations to the model, so is not truly learning from zero examples. To avoid this confusion, we use the term \"meta-learning\" to capture the inner-loop / outer-loop structure of the general method, and the term \"in context-learning\" to refer to the inner loop of meta-learning.",
+    "evidence_b": "As shown in Table 8, fine-tuning improves the model performance drastically compared to few-shot learning on datasets large and small. We take the GPT-3 few-shot result on RTE from the GPT-3 paper (Brown et al., 2020). For MNLI-matched, we use two demonstrations per class and six in-context examples in total."
+  },
+  "q051": {
+    "type": "multi",
+    "evidence_a": "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37].",
+    "evidence_b": "Another sub-ﬁeld with similar goals is semi-supervised learning where approaches such as UDA [XDH+19] also explore methods of ﬁne-tuning when very little labeled data is available."
+  },
+  "q052": {
+    "type": "multi",
+    "evidence_a": "Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes prevalent issues of hallucination and error propagation in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generating human-like task-solving trajectories that are more interpretable than baselines without reasoning traces.",
+    "evidence_b": "Given just a handful of human-written examples of how an API can be used, we let a LM annotate a huge language modeling dataset with potential API calls. We then use a self-supervised loss to determine which of these API calls actually help the model in predicting future tokens."
+  },
+  "q053": {
+    "type": "multi",
+    "evidence_a": "Mistral 7B demonstrates that a carefully designed language model can deliver high performance while maintaining an efficient inference.",
+    "evidence_b": "The source language is automatically detected using the fastText classifier (Joulin et al., 2016), while the target language is always set to English."
+  },
+  "q064": {
+    "type": "single",
+    "evidence": "RLHF is a complex and often unstable procedure, first fitting a reward model that reflects the human preferences, and then fine-tuning the large unsupervised LM using reinforcement learning to maximize this estimated reward without drifting"
+  },
+  "q065": {
+    "type": "single",
+    "evidence": "\"We propose FlashAttention, an IO-aware exact attention algorithm that uses tiling to reduce the number of memory reads/writes\""
+  }
+}

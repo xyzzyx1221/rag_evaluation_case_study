@@ -1,0 +1,15 @@
+langchain==0.3.6
+langchain-core==0.3.63
+langchain-community==0.3.5
+langchain-text-splitters
+langchain-groq==0.2.1
+sentence-transformers
+streamlit
+Pypdf
+beautifulsoup4==4.14.3
+chromadb
+groq==0.37.1
+pydub
+audio-recorder-streamlit
+unstructured
+python-pptx

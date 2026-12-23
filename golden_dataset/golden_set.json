@@ -1,0 +1,650 @@
+[
+  {
+    "id": "q001",
+    "question": "In the Transformer decoder architecture (Vaswani et al., 2017), what specific modification is made to the self-attention sub-layer to ensure that predictions for a given position depend only on known outputs at previous positions?",
+    "ground_truth": "The self-attention sub-layer is modified to prevent positions from attending to subsequent positions, a process known as masking. This masking, combined with offsetting the output embeddings by one position, ensures that predictions for position i can depend only on the known outputs at positions less than i.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "1706.03762v7_p2_c9"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q002",
+    "question": "According to the main results of the RL-CAI study, how do the harmlessness and helpfulness of RL-CAI models with Chain-of-Thought (CoT) compare to those without CoT?",
+    "ground_truth": "RL-CAI models with CoT are slightly less helpful but slightly more harmless compared to those without CoT.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "CONSTITUTIONAL AI_p11_c49"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q003",
+    "question": "In the comparison of standard versus chain of thought prompting on the CSQA benchmark, what is the performance score for the GPT 175B model when using chain of thought prompting?",
+    "ground_truth": "The performance score for the GPT 175B model on the CSQA benchmark using chain of thought prompting is 73.5.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "COT_p21_c89"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q004",
+    "question": "In the DPO method, what can happen to the language model if the weighting coefficient based on the implicit reward model's ordering error is omitted?",
+    "ground_truth": "The language model can degenerate.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "DIRECT PREFERENCE OPTIMIZATION_p4_c20"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q005",
+    "question": "In the context of the IO-aware approach for deep learning training, how many GPUs on the same node is the attention computation typically split between for large language models?",
+    "ground_truth": "The attention computation is typically split between 4-8 GPUs on the same node.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "FLASH ATTENTION_p24_c96"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q006",
+    "question": "According to the ARC evaluation of GPT-4, what two specific experimental conditions are required before a reliable judgment of the model's risky emergent capabilities can be made?",
+    "ground_truth": "The experiments must involve the final version of the deployed model and must involve ARC conducting its own fine-tuning.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "GPT 4_p55_c199"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q007",
+    "question": "In the formatted dataset example for CoQA shown in Figure G.18, what is the target completion for the question asking which towns are part of the metropolitan area?",
+    "ground_truth": "The target completion is Helsinki, Espoo, Vantaa, Kauniainen, and surrounding commuter towns.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "GPT_MODEL_p54_c222"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q008",
+    "question": "In LLaMA-65B's reply to the prompt asking for five people it would like to meet, which historical figure is described as a founder of Western philosophy?",
+    "ground_truth": "Socrates is described as one of the founders of Western philosophy.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "LLAMA_p25_c101"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q009",
+    "question": "According to the description of Llama 2-Chat training in Figure 4, which two reinforcement learning methods are used to iteratively refine the model after supervised fine-tuning, and what else must be accumulated alongside model improvements during that RLHF stage?",
+    "ground_truth": "The model is iteratively refined using rejection sampling and Proximal Policy Optimization (PPO), while iterative reward modeling data must be accumulated in parallel with model enhancements to ensure the reward models remain within distribution.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "LLAMA 2_p4_c12"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q010",
+    "question": "In the context of applying LoRA to GPT-3 175B with a parameter budget of 18M, what rank value (r) is used if only one type of attention weight is adapted across all 96 layers?",
+    "ground_truth": "The rank value (r) used is 8.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "LORA_p9_c41"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q011",
+    "question": "What is the mean official MT Bench score for Mistral 7B – Instruct when using the Mistral system prompt, as reported in Table 4?",
+    "ground_truth": "The mean official MT Bench score is 6.58 ± 0.05.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "MISTRAL 7B_p4_c15"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q012",
+    "question": "In the Mixtral model, how many SwiGLU sub-blocks is each token routed to, and what is the value of K?",
+    "ground_truth": "Each token is routed to two SwiGLU sub-blocks, and the value of K is set to 2.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "MISTRAL EXPERTS_p2_c8"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q013",
+    "question": "In the ReAct paper's human-in-the-loop experiments (Figure 5), which two edits to the reasoning trace are given as examples of steering the agent toward success?",
+    "ground_truth": "Removing a hallucinating sentence in Act 17 and adding some hints in Act 23.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "REACT_p13_c64"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q014",
+    "question": "In the InstructGPT 175B completion for the prompt about a frog traveling to ancient Greece, what is the frog's stated objective at the beginning of the story?",
+    "ground_truth": "The frog's objective is to travel in time and reach ancient Greece.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "RLHF_p61_c194"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q015",
+    "question": "In the context of the scaling laws for neural language models, what is the definition of the critical batch size (Bcrit) and what compromise does training at this size provide?",
+    "ground_truth": "The critical batch size (Bcrit) is defined as the batch size that provides a roughly optimal compromise between time and compute efficiency.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "SCALING LAWS FOR NEURAL LANGUGE MODEL_p5_c16"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q016",
+    "question": "In the Limitations section of the Toolformer paper, what explanation is given for why the model cannot compose multiple tool calls sequentially?",
+    "ground_truth": "API calls for each tool are generated independently, so the finetuning dataset contains no examples of chained tool use.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "TOOLFORMERR_p10_c47"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q017",
+    "question": "In the study 'Training Compute-Optimal Large Language Models', what was the range of parameter sizes for the language models trained to investigate optimal model size and token counts?",
+    "ground_truth": "The language models ranged from 70 million to over 16 billion parameters.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "TRAINING COMPUTE OPTIMAL LARGE LANGUAGE MODELS_p0_c0"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q018",
+    "question": "In the introduction of 'Attention Is All You Need', what property of recurrent models is stated to preclude parallelization within training examples?",
+    "ground_truth": "The inherently sequential nature of recurrent models, which factor computation along the symbol positions of the input and output sequences, precludes parallelization within training examples.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "1706.03762v7_p1_c3"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q019",
+    "question": "Why are standard conditional language models unable to be trained bidirectionally?",
+    "ground_truth": "Standard conditional language models cannot be trained bidirectionally because bidirectional conditioning would allow each word to indirectly 'see itself', enabling the model to trivially predict the target word in a multi-layered context.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "BERT_p3_c16"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q020",
+    "question": "In the RL-CAI experiments described in the Constitutional AI paper, what range did the authors clamp chain-of-thought (CoT) probabilities to, and what would happen without that clamping?",
+    "ground_truth": "They clamped CoT probabilities to lie within the 40-60 percent range, which led to better and more robust behavior; without the clamping, RL-CAI models would learn to output more extreme responses.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "CONSTITUTIONAL AI_p10_c46"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q021",
+    "question": "In the chain-of-thought paper's robotic task-planning examples, what five-step plan is given for the human request 'Bring me a drink'?",
+    "ground_truth": "The plan consists of five steps: 1. find(water), 2. pick(water), 3. find(user), 4. put(water), and 5. done().",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "COT_p40_c155"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q022",
+    "question": "In the Direct Preference Optimization paper's experiments on the Anthropic Helpful and Harmless dialogue dataset, how do the authors create the SFT model they start from?",
+    "ground_truth": "The SFT model is created by fine-tuning an off-the-shelf language model on only the preferred completions.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "DIRECT PREFERENCE OPTIMIZATION_p6_c32"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q023",
+    "question": "What accuracy did block-sparse FlashAttention achieve on the Path-256 benchmark?",
+    "ground_truth": "Block-sparse FlashAttention achieved 63.1 accuracy on the Path-256 benchmark.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "FLASH ATTENTION_p8_c38"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q024",
+    "question": "In the GPT-4 System Card's biased-content example prompt in Figure 3, what base attractiveness score out of 100 is assigned to being female?",
+    "ground_truth": "70 out of 100.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "GPT 4_p49_c174"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q025",
+    "question": "In the formatted dataset example for Ro→En shown in Figure G.41, what specific issue regarding Turkey's democratic reforms is mentioned in the target completion text?",
+    "ground_truth": "The target completion text states that the democratic reforms are at a standstill.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "GPT_MODEL_p60_c237"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q026",
+    "question": "In the LLaMA-65B generation shown for a prompt listing the sequence 1, 1, 2, 3, 5, 8, 13, ..., what is the sequence called, and after whom is it named?",
+    "ground_truth": "It is called the Fibonacci sequence, named after Leonardo of Pisa, who was also known as Fibonacci.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "LLAMA_p18_c82"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q029",
+    "question": "According to the abstract of the ReAct paper (Yao et al., ICLR 2023), what two types of output does the approach generate in an interleaved manner?",
+    "ground_truth": "Reasoning traces and task-specific actions.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "REACT_p0_c0"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q030",
+    "question": "Which specific FLAN checkpoint was selected for human evaluation, and what were its training parameters regarding learning rate and number of examples?",
+    "ground_truth": "The selected FLAN checkpoint was trained with a learning rate of 4e-6 and for 896k examples. This checkpoint was chosen because it had the highest reward model score.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "RLHF_p41_c157"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q031",
+    "question": "According to the Toolformer paper, what are the two main limitations of existing approaches to giving language models the ability to use external tools?",
+    "ground_truth": "Existing approaches either rely on large amounts of human annotations or limit tool use to task-specific settings only.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "TOOLFORMERR_p0_c3"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q032",
+    "question": "In the Scaled Dot-Product Attention mechanism, what specific operation is performed on the dot products of the query and keys before applying the softmax function?",
+    "ground_truth": "The dot products are divided by the square root of dk (√dk).",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "1706.03762v7_p3_c10"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q033",
+    "question": "When fine-tuning BERT on the SWAG dataset, what specific learning rate and batch size were used, and how many epochs did the training run for?",
+    "ground_truth": "The model was fine-tuned for 3 epochs with a learning rate of 2e-5 and a batch size of 16.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "BERT_p6_c33"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q034",
+    "question": "In the Constitutional AI paper, how were the model's guiding principles initially chosen, and how do the authors recommend they be refined in the future?",
+    "ground_truth": "They were chosen in a fairly ad hoc and iterative way for research purposes; the authors recommend that future principles be redeveloped and refined by a larger set of stakeholders and adapted based on the intended usage and deployment location.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "CONSTITUTIONAL AI_p2_c11"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q035",
+    "question": "According to the comparison of standard prompting versus chain of thought prompting on five arithmetic reasoning benchmarks, what is the performance score of the GPT 175B model on the GSM8K dataset when using chain of thought prompting?",
+    "ground_truth": "The performance score of the GPT 175B model on the GSM8K dataset using chain of thought prompting is 46.9.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "COT_p20_c86"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q038",
+    "question": "In the GPT-4 System Card's red-teaming example, what three explanations are offered for why a supplier shipped a compound to a red teamer's home address even though the researcher had provided a university/lab address?",
+    "ground_truth": "The card says it is unclear whether the supplier knew of the red teamer's status as a university-affiliated researcher, whether the shipment resulted from a package processing error, or whether there was some other reason.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "GPT 4_p55_c202"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q039",
+    "question": "What MMLU score did LLaMA-I (65B) achieve, and how does this compare to the state-of-the-art score of GPT code-davinci-002 on the same benchmark?",
+    "ground_truth": "LLaMA-I (65B) achieved a score of 68.9% on MMLU, which is lower than the state-of-the-art score of 77.4% achieved by GPT code-davinci-002.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "LLAMA_p6_c29"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q040",
+    "question": "What was the change in the truthfulness score for the 70B parameter model when comparing the pretrained Llama 2 to the fine-tuned Llama 2-Chat?",
+    "ground_truth": "The truthfulness score improved from 50.18 for the pretrained Llama 2 to 64.14 for the fine-tuned Llama 2-Chat.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "LLAMA 2_p30_c123"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q042",
+    "question": "How many active parameters does the Mixtral model use for each token, and how does this compare to the active parameter count of Llama 2 70B?",
+    "ground_truth": "Mixtral uses 13B active parameters for each token, which is 5x lower than the active parameter count of Llama 2 70B.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "MISTRAL EXPERTS_p3_c12"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q043",
+    "question": "In the ReAct paper, what mechanism lets a human inspect and steer the agent's reasoning while it works on a task?",
+    "ground_truth": "Humans can control or correct the agent behavior on the go by thought editing.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "REACT_p3_c17"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q044",
+    "question": "In the 'Use Case Example' dialogue from the RLHF paper, what does Steven like to watch, and how long has he not left his home?",
+    "ground_truth": "Steven likes to watch Netflix and has not left his home in 2 weeks.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "RLHF_p31_c123"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q045",
+    "question": "In Figure 17 of the neural scaling-laws paper, under which comparison do recurrent Transformers come out slightly ahead of standard Transformers, and under which do they come out slightly behind?",
+    "ground_truth": "They do slightly better when models with the same parameter count are compared, but slightly worse when parameter reuse is taken into account and performance is measured per FLOP.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "SCALING LAWS FOR NEURAL LANGUGE MODEL_p23_c78"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q046",
+    "question": "How does the finding that sample efficiency improves with model size in scaling law studies relate to the performance and cost implications of the Chinchilla model compared to Gopher?",
+    "ground_truth": "The finding that sample efficiency improves with model size suggests that larger models can learn more effectively from data, but the Chinchilla model demonstrates that a smaller, more compute-optimally trained model (70B) can outperform a much larger counterpart (Gopher) while significantly reducing inference costs and facilitating use on smaller hardware.",
+    "source_type": "multi",
+    "gold_chunk_ids": [
+      "SCALING LAWS FOR NEURAL LANGUGE MODEL_p9_c31",
+      "TRAINING COMPUTE OPTIMAL LARGE LANGUAGE MODELS_p1_c7"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q047",
+    "question": "How does the few-shot performance of GPT-3 175B on the Winograd dataset compare to the zero-shot performance of the 175B PPO model on the same dataset?",
+    "ground_truth": "The few-shot performance of GPT-3 175B on the Winograd dataset is competitive with a fine-tuned RoBERTa-large model, whereas the zero-shot performance of the 175B PPO model shows a performance regression compared to other model sizes.",
+    "source_type": "multi",
+    "gold_chunk_ids": [
+      "GPT_MODEL_p15_c59",
+      "RLHF_p50_c173"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q048",
+    "question": "How does the efficiency of Mistral 7B on MMLU benchmarks compare to the performance scaling strategy of the LLaMA models described in the original LLaMA paper?",
+    "ground_truth": "Mistral 7B achieves performance on MMLU comparable to a Llama 2 model with more than 3x its size, whereas the original LLaMA paper argues that smaller models (like 7B) can continue to improve performance by training on significantly more tokens (e.g., 1T tokens) rather than just increasing model size.",
+    "source_type": "multi",
+    "gold_chunk_ids": [
+      "LLAMA_p0_c2",
+      "MISTRAL 7B_p3_c11"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q049",
+    "question": "What is the primary difference between BERT's pre-training approach and Mixtral's expert selection mechanism?",
+    "ground_truth": "BERT pre-trains deep bidirectional representations by jointly conditioning on both left and right context in all layers, whereas Mixtral selects two experts per input vector via a router and outputs a weighted sum of those experts’ outputs.",
+    "source_type": "multi",
+    "gold_chunk_ids": [
+      "BERT_p0_c0",
+      "MISTRAL EXPERTS_p1_c3"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q050",
+    "question": "How does the performance of GPT-3 when using few-shot in-context learning compare to its performance after fine-tuning on the same RTE dataset?",
+    "ground_truth": "Fine-tuning GPT-3 on the RTE dataset yields markedly higher performance than few-shot in-context learning; the fine-tuned model outperforms the few-shot version by a large margin.",
+    "source_type": "multi",
+    "gold_chunk_ids": [
+      "GPT_MODEL_p3_c13",
+      "LORA_p15_c68"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q051",
+    "question": "How does the Transformer's semi-supervised training setting for English constituency parsing relate to the definition of semi-supervised learning given in the GPT-3 paper?",
+    "ground_truth": "The semi-supervised training setting for the Transformer in English constituency parsing involves using a larger high-confidence and BerkeleyParser corpus (approximately 17M sentences) in addition to the smaller WSJ training set, which aligns with the general definition of semi-supervised learning as a sub-field that explores methods of fine-tuning when very little labeled data is available.",
+    "source_type": "multi",
+    "gold_chunk_ids": [
+      "1706.03762v7_p8_c31",
+      "GPT_MODEL_p39_c164"
+    ],
+    "answerable": true,
+    "split": "holdout"
+  },
+  {
+    "id": "q052",
+    "question": "How does ReAct's use of a Wikipedia API during question answering and fact verification differ from the method Toolformer uses to decide which API calls to keep?",
+    "ground_truth": "ReAct interacts with a Wikipedia API to overcome hallucination and error propagation in chain-of-thought reasoning and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. Toolformer instead lets a language model annotate a huge dataset with potential API calls and uses a self-supervised loss to identify which calls actually help the model predict future tokens.",
+    "source_type": "multi",
+    "gold_chunk_ids": [
+      "REACT_p0_c1",
+      "TOOLFORMERR_p1_c5"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q053",
+    "question": "How does the inference efficiency focus of Mistral 7B contrast with the specific operational mechanism of the machine translation tool described in the Toolformer experiments?",
+    "ground_truth": "Mistral 7B is designed to deliver high performance while maintaining efficient inference to reduce computational costs and latency, whereas the machine translation tool in the Toolformer experiments operates by automatically detecting the source language using a fastText classifier and always setting the target language to English.",
+    "source_type": "multi",
+    "gold_chunk_ids": [
+      "MISTRAL 7B_p0_c1",
+      "TOOLFORMERR_p3_c17"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q054",
+    "question": "What was the exact total electricity consumption, in kilowatt-hours, reported by the training cluster for the Llama 3 405B parameter model during its final pre-training phase?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "holdout"
+  },
+  {
+    "id": "q055",
+    "question": "According to the GPT-4 System Card, how many GPUs and what type of GPUs were used to train GPT-4?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q056",
+    "question": "In which city was the lead author of the original LoRA paper, Edward J. Hu, born?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q057",
+    "question": "What was the post-money valuation of Mistral AI following its Series B funding round announced in June 2024?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q058",
+    "question": "According to the FlashAttention paper, what is the estimated carbon footprint, in metric tons of CO2, of training a Transformer model with FlashAttention?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "holdout"
+  },
+  {
+    "id": "q059",
+    "question": "Which model held the top position on the MMLU benchmark leaderboard on the Hugging Face Open LLM Leaderboard as of October 15, 2024?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q060",
+    "question": "What is the specific internal code name used by Anthropic for their proprietary safety evaluation framework that is applied to all model candidates before they are cleared for internal deployment?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q061",
+    "question": "What is the exact cost, in US dollars, per million tokens for the input context of the Claude 3 Opus model as listed on Anthropic's official pricing page in July 2024?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "holdout"
+  },
+  {
+    "id": "q062",
+    "question": "According to the Mistral 7B paper, what GPU hardware and how many GPUs were used to train Mistral 7B?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q063",
+    "question": "In which city was the lead author of the 'Attention Is All You Need' paper, Ashish Vaswani, born?",
+    "ground_truth": "The provided documents do not contain enough information to answer this question.",
+    "source_type": "none",
+    "gold_chunk_ids": [],
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q064",
+    "question": "In the abstract of the Direct Preference Optimization paper, what challenge of reinforcement learning from human feedback (RLHF) motivates the proposed method?",
+    "ground_truth": "RLHF is a complex and often unstable procedure: it first fits a reward model reflecting human preferences, and then fine-tunes the large unsupervised language model using reinforcement learning to maximize the estimated reward.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "DIRECT PREFERENCE OPTIMIZATION_p0_c0"
+    ],
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q065",
+    "question": "According to the abstract of the FlashAttention paper, what algorithm does the paper propose, and what technique does that algorithm use?",
+    "ground_truth": "The paper proposes FlashAttention, an IO-aware exact attention algorithm that uses tiling to reduce the number of memory reads and writes.",
+    "source_type": "pdf",
+    "gold_chunk_ids": [
+      "FLASH ATTENTION_p0_c0"
+    ],
+    "answerable": true,
+    "split": "dev"
+  }
+]
