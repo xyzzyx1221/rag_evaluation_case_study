@@ -334,3 +334,13 @@ The run is resumable: completed `(case_id, metric)` rows are reused and error/fa
 - **[R6]** Aalto University. *Master's thesis evaluating RAG pipelines* (reranking experiment). https://aaltodoc.aalto.fi/handle/123456789/149374
 
 Internal results are those recorded in `results/complete_log_of_the_evaluation_process.csv`, the component reports, and the PDF reports in `evaluation_reports_and_analysis/`.
+
+---
+
+## Developer
+
+**Ranveer Raj**  
+Final-year Engineering Student, National Institute of Technology (NIT) Raipur  
+LinkedIn: [www.linkedin.com/in/ranveerrajnitrr](https://www.linkedin.com/in/ranveerrajnitrr)
+
+If you found this repository useful, please consider giving it a star, sharing it, or connecting on LinkedIn. Feedback and suggestions are welcome.
